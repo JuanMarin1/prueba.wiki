@@ -1,1 +1,0 @@
-![](http://okorum.com/wp-content/uploads/2016/03/logookorum.png)
