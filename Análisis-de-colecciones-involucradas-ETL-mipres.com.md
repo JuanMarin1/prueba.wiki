@@ -1,0 +1,1 @@
+[Análisis de colecciones involucradas ETL mipres.com](https://docs.google.com/document/d/1-DOU2-MMGg9bDvk2vuvzAyMFp7Ev0L10Nxdr5s-Lk_Y/edit#)
